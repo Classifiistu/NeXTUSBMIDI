@@ -1,0 +1,14 @@
+"Title" = "Tseng Labs ET4000";
+"Family" = "Display";
+"Version" = "4.00";
+"Location" = "";
+"Instance" = "0";
+"Driver Name" = "TsengLabsET4000";
+"DMA Channels" = "";
+"IRQ Levels" = "";
+"I/O Ports" = "0x3b4-0x3b5 0x3b8-0x3bb 0x3c0-0x3cf 0x3d4-0x3dc 0x46E8-0x46E9";
+"Memory Maps" = "0xa0000-0xbffff 0xc0000-0xcffff";
+"VGA Memory Maps" = "0xa0000-0xbffff 0xc0000-0xcffff";
+"Display Mode" = "Height: 768 Width: 1024 Refresh: 60Hz ColorSpace: BW:2";
+"PostScript Driver" = "/usr/lib/NextStep/Displays/SVGA_psdrvr";
+"SVGA PostScript Driver Extension" = "TsengLabsET4000_psdrvr";

@@ -1,0 +1,14 @@
+resources::
+	@for tab in $(PRODUCT_ROOT)/*.table; do			\
+	    chmod 644 $$tab;					\
+	    echo "\"Server Name\" = \"$(NAME)\";" >> $$tab;	\
+	    chmod 444 $$tab;					\
+	done
+
+# We need to do this since app_makefiles don't
+installhdrs::
+	@for i in $(TOOLS) $(SUBPROJECTS) $(BUNDLES) none; do	\
+	    if [ $$i = none ]; then break; fi;			\
+	    echo Installing headers for $$i;			\
+	    (cd $$i; make $@ "DSTROOT=$(DSTROOT)");		\
+	done

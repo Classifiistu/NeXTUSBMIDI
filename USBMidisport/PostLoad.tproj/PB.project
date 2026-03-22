@@ -1,0 +1,14 @@
+DOCICONFILES = ();
+FILESTABLE = {
+    OTHER_SOURCES = (Makefile.preamble, Makefile, Makefile.postamble);
+    OTHER_LIBS = (Driver);
+    H_FILES = ();
+    CLASSES = (PostLoad.m);
+};
+LOCALIZABLE_FILES = {
+};
+PROJECTVERSION = 1.1;
+PROJECTTYPE = Tool;
+PROJECTNAME = PostLoad;
+GENERATEMAIN = YES;
+LANGUAGE = English;

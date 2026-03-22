@@ -1,0 +1,6 @@
+MAKEFILEDIR = /NextDeveloper/Makefiles/driverkit
+MAKEFILE = Makefile.main_driver
+
+# shouldn't need to define the following flags to be able to do PCI stuff
+PRIVATE_DEFINES = -DKERNEL_PRIVATE -DDRIVER_PRIVATE
+OTHER_CFLAGS = -I/LocalDeveloper/Headers $(PRIVATE_DEFINES)

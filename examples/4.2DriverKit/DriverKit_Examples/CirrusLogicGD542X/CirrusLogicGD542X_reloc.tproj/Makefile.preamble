@@ -1,0 +1,4 @@
+MAKEFILEDIR = /NextDeveloper/Makefiles/driverkit
+MAKEFILE = Makefile.main_driver
+
+OTHER_CFLAGS = -I/LocalDeveloper/Headers

@@ -1,0 +1,10 @@
+"Title" = "USB MIDISPORT";
+"Version" = "0.1";
+"Driver Name" = "USBMidisport";
+"Family" = "USBMidisport";
+"Instance" = "0";
+"Post-Load" = "PostLoad";
+"Class Names" = "USBMidisport";
+"Path 0" = "/dev/usbmidi0";
+"Minor Device Number" = "0";
+"Driver Version" = "USB MIDISPORT MIDI";

@@ -1,0 +1,18 @@
+BUNDLE_EXTENSION = config;
+FILESTABLE = {
+    OTHER_SOURCES = (Makefile, Makefile.postamble, Makefile.preamble, README);
+    OTHER_RESOURCES = (Default.table, Info.rtf);
+    STRINGS_FILES = (Localizable.strings);
+    TOOLS = (ProAudioSpectrum16_reloc.tproj);
+    SUBPROJECTS = ();
+};
+LOCALIZABLE_FILES = {
+    Info.rtf;
+    Localizable.strings;
+};
+PROJECTVERSION = 1.1;
+INSTALLDIR = /usr/Devices;
+PROJECTTYPE = Bundle;
+PROJECTNAME = ProAudioSpectrum16;
+GENERATEMAIN = YES;
+LANGUAGE = English;

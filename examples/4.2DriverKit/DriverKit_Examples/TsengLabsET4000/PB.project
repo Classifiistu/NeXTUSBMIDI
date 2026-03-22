@@ -1,0 +1,20 @@
+LANGUAGE = English;
+FILESTABLE = {
+    C_FILES = ();
+    OTHER_RESOURCES = (Default.table);
+    OTHER_SOURCES = (Makefile, Makefile.postamble, Makefile.preamble);
+    H_FILES = ();
+    SUBPROJECTS = ();
+    OTHER_LINKED = ();
+    STRINGS_FILES = (Localizable.strings);
+    TOOLS = (TsengLabsET4000_reloc.tproj, TsengLabsET4000_psdrvr.tproj);
+};
+LOCALIZABLE_FILES = {
+    Localizable.strings;
+};
+PROJECTVERSION = 1.1;
+PROJECTTYPE = Bundle;
+PROJECTNAME = TsengLabsET4000;
+GENERATEMAIN = YES;
+BUNDLE_EXTENSION = config;
+DOCICONFILES = ();

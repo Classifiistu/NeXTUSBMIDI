@@ -1,0 +1,21 @@
+DOCICONFILES = ();
+LOCALIZABLE_FILES = {
+    DriverHelp;
+    Localizable.strings;
+    PCI.strings;
+    EISA.strings;
+};
+LANGUAGE = English;
+PROJECTVERSION = 1.1;
+INSTALLDIR = /private/Drivers/i386;
+PROJECTTYPE = Bundle;
+PROJECTNAME = QVision;
+GENERATEMAIN = YES;
+BUNDLE_EXTENSION = config;
+FILESTABLE = {
+    OTHER_SOURCES = (QVision.info, Makefile, Makefile.postamble, Makefile.preamble);
+    OTHER_RESOURCES = (Default.table, Display.modes, EISA.modes, EISA.table, DriverHelp, PCI.modes, PCI.table);
+    STRINGS_FILES = (EISA.strings, Localizable.strings, PCI.strings);
+    TOOLS = (QVision_reloc.tproj);
+    SUBPROJECTS = ();
+};

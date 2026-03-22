@@ -1,0 +1,20 @@
+# The info file for the Compaq QVision Display Driver
+
+# These fields will be displayed in the Info View
+Title		Compaq QVision Adapter Display Driver 
+Version		OPENSTEP for Mach Release 4.0, Driver Version 4.00
+Description	This package contains the device driver for Compaq QVision display adapter. Install it only on Intel-based computers running OPENSTEP for Mach Release 4.0. After installing this device driver, use Configure.app to add and configure it to work with OPENSTEP for Mach.
+
+
+# These fields are used for the installed and floppy locations
+DefaultLocation		/
+Relocatable		NO
+Diskname		QVision #%d
+
+Application		NO
+LibrarySubdirectory	Standard
+InstallOnly 		YES
+DisableStop		YES
+LongFilenames		YES
+
+

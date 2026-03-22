@@ -1,0 +1,14 @@
+LANGUAGE = English;
+FILESTABLE = {
+    OTHER_SOURCES = (Makefile.preamble, Makefile, Makefile.postamble, Load_Commands.sect);
+    H_FILES = (QVision.h, QVisionModes.h, vgaModes.h);
+    OTHER_LINKED = ();
+    CLASSES = (QVision.m, QVisionDAC.m, QVisionSetMode.m);
+    C_FILES = (QVisionModes.c, vgaModes.c);
+};
+LOCALIZABLE_FILES = {
+};
+PROJECTVERSION = 1.1;
+PROJECTTYPE = Tool;
+PROJECTNAME = QVision_reloc;
+GENERATEMAIN = YES;

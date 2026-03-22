@@ -1,0 +1,6 @@
+Apple Releases DriverKit Package for OpenStep 4.2
+
+July 5, 1998
+
+
+This week Apple released the OpenStep 4.2 DriverKit development kit. It includes example drivers for nine different devices including audio cards, video cards and SCSI interfaces, as well as the headers and makefiles required.

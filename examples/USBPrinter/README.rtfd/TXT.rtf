@@ -1,0 +1,59 @@
+{\rtf0\ansi{\fonttbl\f0\fswiss Helvetica;}
+\paperw14820
+\paperh8940
+\margl120
+\margr120
+\pard\tx520\tx1060\tx1600\tx2120\tx2660\tx3200\tx3720\tx4260\tx4800\tx5320\f0\b\i0\ulnone\fs36\fc0\cf0 INSTALLATION\
+
+\b0\fs24 \
+Installation of this printer driver is quite straightforward.  Simply follow these steps:\
+\
+	o  Drag the USBPrinter.config to the /usr/Devices folder\
+\
+	o  Using Configure.app, add USBPrinter.config to your system.\
+\
+	o  Drag your printer's PPD file to the /NextLibrary/PrinterTypes/English.lproj folder.\
+
+\pard\tx520\tx800\tx1600\tx2120\tx2660\tx3200\tx3720\tx4260\tx4800\tx5320\fc0\cf0 		The PPD file comes with the printer, or can usually be found on Adobe's web site,\
+		www.adobe.com\
+
+\pard\tx520\tx1060\tx1600\tx2120\tx2660\tx3200\tx3720\tx4260\tx4800\tx5320\fc0\cf0 \
+	o  Using PrintManager.app, install your printer exactly as if it were 
+\pard\tx760\tx1060\tx1600\tx2120\tx2660\tx3200\tx3720\tx4260\tx4800\tx5320\fi-520\li520\fc0\cf0 a parallel printer\
+\
+
+\pard\tx540\tx1060\tx1600\tx2120\tx2660\tx3200\tx3720\tx4260\tx4800\tx5320\fi-520\li520\fc0\cf0 	o  Using NetInfoManager.app, select the /printers/PrinterName/Comm 
+\pard\tx800\tx1060\tx1600\tx2120\tx2660\tx3200\tx3720\tx4260\tx4800\tx5320\fi-520\li520\fc0\cf0 entry and
+\pard\tx540\tx1060\tx1600\tx2120\tx2660\tx3200\tx3720\tx4260\tx4800\tx5320\fi-520\li520\fc0\cf0 \
+
+\pard\tx800\tx1060\tx1600\tx2120\tx2660\tx3200\tx3720\tx4260\tx4800\tx5320\fi-520\li520\fc0\cf0 	double-click it..  On my machine, the printer is named Local_Printer, and the\
+	NetInfoManager panel looks like this:\
+\
+	
+{{\NeXTGraphic706 netinfo.tiff \width13420 \height5420
+}
+¬}\pard\tx800\tx1060\tx1600\tx2120\tx2660\tx3200\tx3720\tx4260\tx4800\tx5320\f0\b0\i0\ulnone\fs24\fi-520\li520\fc0\cf0 \
+
+\pard\tx520\tx1060\tx1600\tx2120\tx2660\tx3200\tx3720\tx4260\tx4800\tx5320\fc0\cf0 \
+\
+	When you double-click the Comm entry, a panel like this will appear:\
+\
+	    
+{{\NeXTGraphic786 comm.tiff \width6760 \height6700
+}
+¬}\pard\tx520\tx1060\tx1600\tx2120\tx2660\tx3200\tx3720\tx4260\tx4800\tx5320\f0\b0\i0\ulnone\fs24\fc0\cf0 \
+\
+	o  Select the OutputPath entry, select the associated Value entry, and change the\
+
+\pard\tx800\tx1060\tx1600\tx2120\tx2660\tx3200\tx3720\tx4260\tx4800\tx5320\fc0\cf0 	value to /dev/usblp0 using the text field at the bottom of the panel.  Press the\
+	'enter' key on the keyboard to confirm this change.\
+
+\pard\tx520\tx1060\tx1600\tx2120\tx2660\tx3200\tx3720\tx4260\tx4800\tx5320\fc0\cf0 \
+	o  Save the changes to NetInfo.\
+\
+\
+Your USB printer is now installed.  You may select it from the printer panel as you would\
+any other printer.\
+\
+
+}

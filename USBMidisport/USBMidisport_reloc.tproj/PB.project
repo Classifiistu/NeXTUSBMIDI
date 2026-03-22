@@ -1,0 +1,14 @@
+DOCICONFILES = ();
+FILESTABLE = {
+    OTHER_SOURCES = (Makefile.preamble, Makefile, Makefile.postamble, Makefile.driver_preamble, Load_Commands.sect);
+    OTHER_LIBS = ();
+    H_FILES = (USBMidisport.h, EZLoader.h, IntelHexFile.h);
+    CLASSES = (USBMidisport.m, EZLoader.m, IntelHexFile.m);
+};
+LOCALIZABLE_FILES = {
+};
+PROJECTVERSION = 1.1;
+PROJECTTYPE = Tool;
+PROJECTNAME = USBMidisport_reloc;
+GENERATEMAIN = YES;
+LANGUAGE = English;

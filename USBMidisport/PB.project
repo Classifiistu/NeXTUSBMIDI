@@ -1,0 +1,22 @@
+DOCICONFILES = ();
+DOCEXTENSIONS = ();
+LOCALIZABLE_FILES = {
+    Info.rtf;
+    Localizable.strings;
+};
+PROJECTVERSION = 2.0;
+INSTALLDIR = "$(HOME)/Library";
+PROJECTTYPE = Bundle;
+PROJECTNAME = USBMidisport;
+GENERATEMAIN = YES;
+LANGUAGE = English;
+BUNDLE_EXTENSION = config;
+FILESTABLE = {
+    CLASSES = ();
+    OTHER_RESOURCES = (Default.table, Info.rtf);
+    OTHER_SOURCES = (Makefile.preamble, Makefile, Makefile.postamble);
+    H_FILES = (USBMidisportIOCTL.h);
+    SUBPROJECTS = ();
+    STRINGS_FILES = (Localizable.strings);
+    TOOLS = (PostLoad.tproj, USBMidisport_reloc.tproj);
+};

@@ -1,0 +1,19 @@
+-include $(LOCALMAKEFILEDIR)/Makefile.local_postamble
+include /NextDeveloper/Makefiles/driverkit/Makefile.bundle_postamble
+
+
+# help system stuff
+bundle all::
+	/bin/mv $(PRODUCT_ROOT)/English.lproj/DriverHelp \
+	   $(PRODUCT_ROOT)/English.lproj/Help
+
+clean::
+	/bin/rm -rf *.lproj/DriverHelp/*~
+
+# install .info file
+after_install::
+	if [ ! -d $(DSTROOT)/usr/local/InfoFiles ]; then \
+		/bin/mkdirs $(DSTROOT)/usr/local/InfoFiles;\
+	fi
+	/bin/cp $(SRCROOT)/$(NAME).info \
+		$(DSTROOT)/usr/local/InfoFiles/$(NAME).info

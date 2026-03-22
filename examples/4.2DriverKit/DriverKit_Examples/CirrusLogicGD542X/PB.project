@@ -1,0 +1,20 @@
+LANGUAGE = English;
+FILESTABLE = {
+    C_FILES = ();
+    OTHER_RESOURCES = (Default.table);
+    OTHER_SOURCES = (Makefile, Makefile.postamble, Makefile.preamble);
+    H_FILES = ();
+    SUBPROJECTS = ();
+    OTHER_LINKED = ();
+    STRINGS_FILES = (Localizable.strings);
+    TOOLS = (CirrusLogicGD542X_reloc.tproj, CirrusLogicGD542X_psdrvr.tproj);
+};
+LOCALIZABLE_FILES = {
+    Localizable.strings;
+};
+PROJECTVERSION = 1.1;
+PROJECTTYPE = Bundle;
+PROJECTNAME = CirrusLogicGD542X;
+GENERATEMAIN = YES;
+DOCICONFILES = ();
+BUNDLE_EXTENSION = config;

@@ -1,0 +1,12 @@
+"Title" = "S3 PS/2 ValuePoint";
+"Family" = "Display";
+"Version" = "4.00";
+"Location" = "";
+"Instance" = "0";
+"Driver Name" = "S3";
+"DMA Channels" = "";
+"IRQ Levels" = "";
+"I/O Ports" = "0x3b4-0x3b5 0x3b8-0x3bb 0x3c0-0x3cf 0x3d4-0x3dc";
+"Memory Maps" = "0x43c00000-0x43ffffff 0xa0000-0xbffff 0xc0000-0xcffff";
+"VGA Memory Maps" = "0xa0000-0xbffff 0xc0000-0xcffff";
+"Display Mode" = "Height: 600 Width: 800 Refresh: 60Hz ColorSpace: RGB:555/16";

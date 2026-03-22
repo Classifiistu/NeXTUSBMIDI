@@ -1,0 +1,22 @@
+FILESTABLE = {
+    OTHER_SOURCES = (Makefile, Makefile.postamble, Makefile.preamble);
+    OTHER_RESOURCES = (Default.table, Info.rtf, S3PS2ValuePoint.rtf, S3PS2ValuePoint.table, Display.modes, S3PS2ValuePoint.modes);
+    STRINGS_FILES = (Localizable.strings, S3PS2ValuePoint.strings);
+    TOOLS = (S3_reloc.tproj);
+    SUBPROJECTS = ();
+};
+DOCEXTENSIONS = ();
+LOCALIZABLE_FILES = {
+    Info.rtf;
+    Localizable.strings;
+    S3PS2ValuePoint.strings;
+    S3PS2ValuePoint.rtf;
+};
+PROJECTVERSION = 1.1;
+INSTALLDIR = "";
+PROJECTTYPE = Bundle;
+PROJECTNAME = S3;
+GENERATEMAIN = YES;
+LANGUAGE = English;
+BUNDLE_EXTENSION = config;
+DOCICONFILES = ();

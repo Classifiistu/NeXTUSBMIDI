@@ -1,0 +1,2 @@
+OTHER_CFLAGS =
+OTHER_LDFLAGS =	-U _dyld_func_lookup

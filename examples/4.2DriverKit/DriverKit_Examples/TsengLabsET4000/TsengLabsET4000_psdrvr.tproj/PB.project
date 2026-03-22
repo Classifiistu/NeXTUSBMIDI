@@ -1,0 +1,14 @@
+DOCICONFILES = ();
+LANGUAGE = English;
+LOCALIZABLE_FILES = {
+};
+PROJECTVERSION = 1.1;
+PROJECTTYPE = Tool;
+PROJECTNAME = TsengLabsET4000_psdrvr;
+GENERATEMAIN = YES;
+FILESTABLE = {
+    OTHER_SOURCES = (Makefile.preamble, Makefile, Makefile.postamble, extern_symbols);
+    H_FILES = (SVGAConstants.h);
+    OTHER_LINKED = ();
+    C_FILES = (SVGACustom.c);
+};

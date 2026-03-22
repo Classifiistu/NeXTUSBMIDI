@@ -1,0 +1,12 @@
+LANGUAGE = English;
+FILESTABLE = {
+    OTHER_SOURCES = (Makefile.preamble, Makefile, Makefile.postamble, Load_Commands.sect, Makefile.driver_preamble);
+    H_FILES = (ProAudioSpectrum16.h, ProAudioSpectrum16Inline.h, ProAudioSpectrum16Registers.h);
+    CLASSES = (ProAudioSpectrum16.m);
+};
+LOCALIZABLE_FILES = {
+};
+PROJECTVERSION = 1.1;
+PROJECTTYPE = Tool;
+PROJECTNAME = ProAudioSpectrum16_reloc;
+GENERATEMAIN = YES;
